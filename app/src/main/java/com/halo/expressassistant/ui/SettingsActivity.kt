@@ -1071,7 +1071,7 @@ class SettingsActivity : AppCompatActivity() {
                         setOnClickListener {
                             MaterialAlertDialogBuilder(this@SettingsActivity)
                                 .setTitle("解绑手机号")
-                                .setMessage("确认解绑 ${Store.maskPhone(p)}？该号码名下的快递将不再同步。")
+                                .setMessage("请核对本人手机号：$p\n\n确认解绑？该号码名下的快递将不再同步。")
                                 .setPositiveButton("解绑") { _, _ ->
                                     CoroutineScope(Dispatchers.Main).launch {
                                         try {
